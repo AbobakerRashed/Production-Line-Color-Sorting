@@ -1,6 +1,6 @@
 # Production Line Color Sorting
 
-I programmed this line to start with raw material and end with lids and bases sorted by color. Robot arms handle the material at the CNC machines, which cut the lids and bases. On the conveyor, vision sensors read each part's color. The PLC triggers a pneumatic pusher to send the part into its lane, where a remover takes it off the line.
+I programmed this line to start with raw material and end with lids and bases sorted by color. Robot arms handle the material at the CNC machines, which make the lids and bases. On the conveyor, vision sensors read each part's color and send a signal to the PLC. The PLC uses that signal to trigger the pneumatic pusher for the correct lane. A remover takes the part off the line at the end of the lane.
 
 I wrote the PLC program in **Siemens TIA Portal V16** and tested the line in **Factory I/O**.
 
