@@ -1,12 +1,14 @@
 # Production Line Color Sorting
 
-I programmed this automated production line in **Siemens TIA Portal V16** and simulated it in **Factory I/O**. The PLC coordinates the robot arms, production cells, and conveyors. Vision sensors identify the color of parts on the outfeed so they can be routed to the corresponding lanes.
+CNC machining centers make lids and bases from raw material. Robot arms handle the parts at the machines, and conveyors carry the machined parts to the sorting area. Vision sensors identify each part’s color, pneumatic pushers divert the parts into the corresponding lanes, and removers clear them at the end of the line.
+
+The line was programmed in **Siemens TIA Portal V16** and simulated in **Factory I/O**.
 
 **PLC:** Siemens SIMATIC S7-1500, **CPU 1511-1 PN** (`6ES7511-1AK00-0AB0`).
 
 ## Factory I/O demo
 
-The recording follows the line from robotic part handling at the production cells to color detection and diversion at the conveyor exits. It also shows the ladder logic being monitored in TIA Portal near the end.
+The video shows the full process in Factory I/O.
 
 [Download the Factory I/O demo (MP4)](https://github.com/AbobakerRashed/Production-Line-Color-Sorting/releases/download/factory-io-demo/Production-Sorting.mp4)
 
